@@ -1,0 +1,7 @@
+name: PhonePlugin
+version: '1.0'
+main: phone.PhonePlugin
+api-version: '1.21.11'
+commands:
+  phone:
+    description: Get a phone
